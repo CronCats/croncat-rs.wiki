@@ -142,8 +142,9 @@ Then, the loops can only be run sequentially: A first, then B, etc.
 ## RUN
 
 ### A. Agent Status
-* Agent is Pending: Run a status check every 1min or every 10 blocks, using the  `QueryMsg::GetAgent { account_id: Addr }`  query, and looking at the "status" field on the `Agent` response.
-* Agent is Active: Allow "B" & "C" loops to be performed until status changes away from "Active".
+* When `AgentStatus::Pending`: Run a status check every 1min or every 10 blocks, using the  `QueryMsg::GetAgent { account_id: Addr }`  query, and looking at the "status" field on the `Agent` response.
+* When `AgentStatus::Nominated`: Immediately perform a paid transaction to make the agent active. Uses the message `ExecuteMsg::CheckInAgent {}` .
+* When `AgentStatus::Active`: Allow "B" & "C" loops to be performed until status changes away from "Active".
 
 
 ## B. Scheduled Tasks
