@@ -6,7 +6,7 @@ There are 3 main contexts the agent provides:
 2. **Streams**: Maintains block height and dispatches messages to unified streams
 3. **Actions**: Extendable functionality that is triggered by certain message types found on a stream
 
-TODO: Upload sketch image of providers
+<img src="https://user-images.githubusercontent.com/2633184/193942321-c6dba2f7-a369-4e1e-be04-157affc1f37e.jpg" width="500px" />
 
 ### Providers
 There are 2 types of provider setups:
@@ -33,7 +33,7 @@ The action flow starts every time a new Block Height message comes in from the s
 
 Logic flow can be seen by the following diagram:
 
-TODO: Upload sketch image
+<img src="https://user-images.githubusercontent.com/2633184/193942442-fd55f3dd-3d7a-4314-8e69-b09ed0464218.jpg" width="500px" />
 
 #### Logic Tree:
 1. Query: "Has Tasks"
@@ -53,7 +53,7 @@ TODO: Upload sketch image
 ### Alerts
 Heartbeat alerts are needed to keep the operator in sync with operations of agent.
 
-TODO: Upload sketch image
+<img src="https://user-images.githubusercontent.com/2633184/193942478-4de472d5-963a-46b8-8b23-f170a43d5f5a.jpg" width="500px" />
 
 Configurations:
 * Heartbeat HTTPS Urls
